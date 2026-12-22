@@ -1,9 +1,0 @@
-{
-  "name": "Folio — Editorial Blog Design",
-  "id": "1564182287001439095",
-  "api": "1.0.0",
-  "main": "code.js",
-  "editorType": ["figma"],
-  "documentAccess": "dynamic-page",
-  "networkAccess": { "allowedDomains": ["none"] }
-}
